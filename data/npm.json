@@ -2168,6 +2168,10 @@
    {
     "date": "2026-12-25",
     "downloads": 35254697
+   },
+   {
+    "date": "2026-12-26",
+    "downloads": 32183478
    }
   ],
   "svelte": [
@@ -4338,6 +4342,10 @@
    {
     "date": "2026-12-25",
     "downloads": 1434588
+   },
+   {
+    "date": "2026-12-26",
+    "downloads": 1271775
    }
   ],
   "express": [
@@ -6508,6 +6516,10 @@
    {
     "date": "2026-12-25",
     "downloads": 23703930
+   },
+   {
+    "date": "2026-12-26",
+    "downloads": 20673109
    }
   ],
   "d3": [
@@ -8678,6 +8690,10 @@
    {
     "date": "2026-12-25",
     "downloads": 4024203
+   },
+   {
+    "date": "2026-12-26",
+    "downloads": 3397630
    }
   ],
   "vue": [
@@ -10848,10 +10864,14 @@
    {
     "date": "2026-12-25",
     "downloads": 3080448
+   },
+   {
+    "date": "2026-12-26",
+    "downloads": 2577418
    }
   ]
  },
  "source": "https://github.com/npm/registry/blob/main/docs/download-counts.md",
- "last_updated": "2026-12-26T09:52:54+00:00",
+ "last_updated": "2026-12-27T10:12:51+00:00",
  "errors": []
 }
